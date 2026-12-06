@@ -46,7 +46,7 @@ clube-de-estudos-frontend/
 Clone o repositório:
 
 ```bash
-git clone https://github.com/gaahtenorio/clube-de-estudos-backend.git
+git clone https://github.com/gaahtenorio/clube-de-estudos-frontend.git
 ```
 
 Entre na pasta:
